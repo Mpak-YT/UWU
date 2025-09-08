@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+0986707a01d94f3cf68b2718854ad8a1 CMakeFiles/UWU_autogen
+13d49a6cbb2020aa54334abe4744011c UWU_autogen/timestamp

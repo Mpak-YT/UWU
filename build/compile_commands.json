@@ -1,0 +1,32 @@
+[
+{
+  "directory": "A:/UWU/UWU/build",
+  "command": "a:\\QT\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/UWU.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UWU.dir\\UWU_autogen\\mocs_compilation.cpp.obj -c A:\\UWU\\UWU\\build\\UWU_autogen\\mocs_compilation.cpp",
+  "file": "A:/UWU/UWU/build/UWU_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/UWU.dir/UWU_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "A:/UWU/UWU/build",
+  "command": "a:\\QT\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/UWU.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UWU.dir\\main.cpp.obj -c A:\\UWU\\UWU\\main.cpp",
+  "file": "A:/UWU/UWU/main.cpp",
+  "output": "CMakeFiles/UWU.dir/main.cpp.obj"
+},
+{
+  "directory": "A:/UWU/UWU/build",
+  "command": "a:\\QT\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/UWU.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UWU.dir\\mainwindow.cpp.obj -c A:\\UWU\\UWU\\mainwindow.cpp",
+  "file": "A:/UWU/UWU/mainwindow.cpp",
+  "output": "CMakeFiles/UWU.dir/mainwindow.cpp.obj"
+},
+{
+  "directory": "A:/UWU/UWU/build",
+  "command": "a:\\QT\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/UWU.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UWU.dir\\powerinfodialog.cpp.obj -c A:\\UWU\\UWU\\powerinfodialog.cpp",
+  "file": "A:/UWU/UWU/powerinfodialog.cpp",
+  "output": "CMakeFiles/UWU.dir/powerinfodialog.cpp.obj"
+},
+{
+  "directory": "A:/UWU/UWU/build",
+  "command": "a:\\QT\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/UWU.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UWU.dir\\animationwidget.cpp.obj -c A:\\UWU\\UWU\\animationwidget.cpp",
+  "file": "A:/UWU/UWU/animationwidget.cpp",
+  "output": "CMakeFiles/UWU.dir/animationwidget.cpp.obj"
+}
+]

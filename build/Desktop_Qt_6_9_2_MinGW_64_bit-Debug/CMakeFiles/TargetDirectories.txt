@@ -1,0 +1,9 @@
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/UWU.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/UWU_autogen_timestamp_deps.dir
+A:/UWU/UWU/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/UWU_autogen.dir

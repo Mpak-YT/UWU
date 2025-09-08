@@ -1,0 +1,3 @@
+A:\bin\cmake.exe -E rm -f CMakeFiles\UWU.dir/objects.a
+A:\QT\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\UWU.dir/objects.a @CMakeFiles\UWU.dir\objects1.rsp
+a:\QT\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\UWU.dir/objects.a -Wl,--no-whole-archive -o UWU.exe -Wl,--out-implib,libUWU.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\UWU.dir\linkLibs.rsp

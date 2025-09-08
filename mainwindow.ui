@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="LAB_1">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>100</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::InputMethodHint::ImhHiddenText</set>
+    </property>
+    <property name="text">
+     <string>LAB_1</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="LAB_2">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>200</y>
+      <width>100</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LAB_2</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="LAB_3">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>400</y>
+      <width>100</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LAB_3</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="LAB_4">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>0</y>
+      <width>100</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LAB_4</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="LAB_5">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>200</y>
+      <width>100</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LAB_5</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="LAB_6">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>400</y>
+      <width>100</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LAB_6</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

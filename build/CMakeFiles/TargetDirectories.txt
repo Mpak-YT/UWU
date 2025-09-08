@@ -1,0 +1,9 @@
+A:/UWU/UWU/build/CMakeFiles/UWU.dir
+A:/UWU/UWU/build/CMakeFiles/edit_cache.dir
+A:/UWU/UWU/build/CMakeFiles/rebuild_cache.dir
+A:/UWU/UWU/build/CMakeFiles/list_install_components.dir
+A:/UWU/UWU/build/CMakeFiles/install.dir
+A:/UWU/UWU/build/CMakeFiles/install/local.dir
+A:/UWU/UWU/build/CMakeFiles/install/strip.dir
+A:/UWU/UWU/build/CMakeFiles/UWU_autogen_timestamp_deps.dir
+A:/UWU/UWU/build/CMakeFiles/UWU_autogen.dir
